@@ -64,7 +64,7 @@ src/
 1. Clone the repository:
 
 ```bash
-git clone <your-repository-link>
+git clone https://github.com/maganajustin-dev/it-helpdesk-dashboard.git
 ```
 
 2. Go into the project folder:
